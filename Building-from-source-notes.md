@@ -1,7 +1,7 @@
 First create a Fork of the source code ( if you intend to modify it in any way )
 Then clone the repository you created ( you need git installed, for windows you can get that [here](https://git-scm.com/download/win) )
 ```
-git clone https://github.com/open-rpa/openrpa.git --recursive
+git clone https://github.com/uniplore/openrpa.git --recursive
 ```
 replace url with your git url
 If you cloned and forgot to add --recursive you will be missing the sub modules, you can install those after using
