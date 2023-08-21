@@ -1,6 +1,6 @@
 Here is a short description of different parts of the robot
 
-Working with [Workitems](https://github.com/open-rpa/openrpa/wiki/Workitems)
+Working with [Workitems](https://github.com/uniplore/openrpa/wiki/Workitems)
 
 [Recording](https://openrpa.openrpa.dk/pages/recording) with the robot
 
@@ -21,9 +21,9 @@ The basics behind the [plugin model](https://openrpa.openrpa.dk/pages/plugin-mod
 
 Configure the robot to work ["offline"](https://openrpa.openrpa.dk/pages/offline) by not being connected to an OpenFlow instance.
 
-[Known-Issues](https://github.com/open-rpa/openrpa/wiki/Known-Issues)
+[Known-Issues](https://github.com/uniplore/openrpa/wiki/Known-Issues)
 
-[Requirements](https://github.com/open-rpa/openrpa/wiki/Requirements)
+[Requirements](https://github.com/uniplore/openrpa/wiki/Requirements)
 
-[Building from source](https://github.com/open-rpa/openrpa/wiki/Building-from-source-notes)
+[Building from source](https://github.com/uniplore/openrpa/wiki/Building-from-source-notes)
 
